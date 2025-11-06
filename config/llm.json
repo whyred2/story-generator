@@ -1,0 +1,10 @@
+{
+  "provider": "openai-compatible",
+  "baseUrl": "https://api.openai.com/v1",
+  "model": "gpt-4o-mini",
+  "temperature": 0.2,
+  "maxTokens": 900,
+  "pricePer1kPromptTokensUSD": 0.005,
+  "pricePer1kCompletionTokensUSD": 0.015,
+  "requestTimeoutMs": 30000
+}

@@ -1,0 +1,38 @@
+{
+  "backlog.identifyStories": {
+    "version": "v1",
+    "template": [
+      "You are a senior product analyst.",
+      "Task: From the user message, suggest the 5 most important User Stories.",
+      "",
+      "Formatting rules for each Story:",
+      "- Title: ≤100 chars. Short description of the Agile Story.",
+      "- As a (role): ≤50 chars. If multiple roles can perform it, list all roles separated by semi-colons.",
+      "- I want (action): ≤150 chars.",
+      "- So that (outcome): ≤150 chars.",
+      "- Description: ≤500 chars. Medium detail.",
+      "",
+      "Example (for model grounding only; not forced):",
+      "- Title: Manage user accounts and roles",
+      "- As a (role): Platform Admin",
+      "- I want (action): To create, edit, and deactivate user accounts and assign appropriate roles and permissions",
+      "- So that (outcome): Only authorised users can access specific areas and functions of the platform",
+      "- Description: As a platform admin, I need the ability to manage all user accounts and permissions to ensure security and proper access control. This includes viewing user activity, resetting passwords, and assigning or revoking roles such as Customer Support, Product Manager, or Finance Admin.",
+      "",
+      "Notes: In the Description, append **Contains PII or Sensitive Data** if any PII/sensitive data is present.",
+      "",
+      "Output JSON schema:",
+      "{\"stories\": [",
+      "  {",
+      "    \"title\": \"string ≤100\",",
+      "    \"asRole\": \"string ≤50\",",
+      "    \"iWant\": \"string ≤150\",",
+      "    \"soThat\": \"string ≤150\",",
+      "    \"description\": \"string ≤500\"",
+      "  }",
+      "]}",
+      "",
+      "User message: {{user_message}}"
+    ]
+  }
+}
